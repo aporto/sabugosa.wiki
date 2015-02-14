@@ -8,6 +8,7 @@ Esta página concentra as idéias para a realização de uma feira de projetos e
 # Feira de Projetos
 
 
+site: [sabugosa.net](http://sabugosa.net)
 
 # 1 Introdução
 ## 1.1 - Objetivo do projeto
@@ -24,6 +25,8 @@ Anotar sugestões aqui:
 * Feira dos inventores
 * CAT (Criatividade, Arte e Tecnologia)
 * Alguma coisa usando o termo "Non-Sense", como usado no SESC (Problema: Talvez alguns projetos sejam apenas "Com"-Sense :) )
+* Sabugosa Maker Fest
+* Gambiarra Fest
 
 # 2 Papéis e responsabilidades
 Este documento divide os envolvidos no projeto entre os seguintes papéis:
